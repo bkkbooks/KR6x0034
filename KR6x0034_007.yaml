@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6x0034/n/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第四十三章缺
+  hash: sha256:8e7ca5a700e3187623fc9b35e06613817f3a23b41db541d8232451be736e60ba
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6x0034_N_007-juan-start, juan_n: '007'}
+  - {type: 其他, offset: 0, content: 第四十三章　〔缺〕, id: KR6x0034_N_007-mulu-1, level: '1'}
+metadata:
+  title: 小王統史
+  edition:
+    short: 'n'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/N/N66/N66n0034.xml
+    old_id: N66n0034
+hash: sha256:4867f874ae51464255013ca9b57248f13ce3ec3a3f0713648b6b8834d61a2dc4

@@ -1,0 +1,1454 @@
+canonical_identifier: bkk:krp/KR6x0034/N/v1
+canonical_location: https://kanripo.org/bkk/KR6x0034/N/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 小王統史
+  identifiers:
+    krp: KR6x0034
+    cbeta: N66n0034
+    cbeta_old_id: N66n0034
+    authorityid: CA0008298
+    json_key: N0034
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/N/N66/N66n0034.xml
+    old_id: N66n0034
+  edition:
+    short: 'N'
+assets:
+  parts:
+  - {seq: 1, filename: KR6x0034_001-N.yaml, hash: 'sha256:0da387e0705c291ff6f77aaa7bc9e3f79ba27e9808e8f03ce631203eb98d0257'}
+  - {seq: 2, filename: KR6x0034_002-N.yaml, hash: 'sha256:15a0d195145c648a9293abf8cae5551ae4f95131631c5622b44bf21bacf7267e'}
+  - {seq: 3, filename: KR6x0034_003-N.yaml, hash: 'sha256:cb20d50e21e867d5f3b257b31d697ec3aef964b6d496d3faa74ad9807d9f95ca'}
+  - {seq: 4, filename: KR6x0034_004-N.yaml, hash: 'sha256:aabdffbf2e800208adf9fb1ce60080e763995332a7565b03782935b2d941b793'}
+  - {seq: 5, filename: KR6x0034_005-N.yaml, hash: 'sha256:2c125c01e45edd3ddc0b2c5c7a878872f23d988d24c4e9238088312440caf740'}
+  - {seq: 6, filename: KR6x0034_006-N.yaml, hash: 'sha256:a6408906731aaa892325e53e8b3295232854c86e52f89c07542619da09e83328'}
+  - {seq: 7, filename: KR6x0034_007-N.yaml, hash: 'sha256:4867f874ae51464255013ca9b57248f13ce3ec3a3f0713648b6b8834d61a2dc4'}
+  - {seq: 8, filename: KR6x0034_008-N.yaml, hash: 'sha256:24a8ce17dd76fe75e116455e5803556f3396cbbf9d1a43a8c26f17a7b9fe96d3'}
+  - {seq: 9, filename: KR6x0034_009-N.yaml, hash: 'sha256:8c9b8fbc3a7e168cfc667a5dbab99b2b106af44b21c7082f0e28d53effe21f86'}
+  - {seq: 10, filename: KR6x0034_010-N.yaml, hash: 'sha256:d7994738d62493b6fcb1c6916bd7584aae3a10a927fa16baa359e97e7fa5c9a9'}
+  - {seq: 11, filename: KR6x0034_011-N.yaml, hash: 'sha256:32e0c55d1376ae92ae8a782e322a06af2c4df8ac73fd5d110711a03609aaf63a'}
+  - {seq: 12, filename: KR6x0034_012-N.yaml, hash: 'sha256:92b38ca569285ba5815b3db493f41ae5e216907425abc879ab3c4ab89f39936c'}
+  - {seq: 13, filename: KR6x0034_013-N.yaml, hash: 'sha256:df694eff1b90684861758ca4af898285c01bf84497a04396d83b50a877a72126'}
+  - {seq: 14, filename: KR6x0034_014-N.yaml, hash: 'sha256:2f68319d7bd4780225725f44e3f22c757b4caa2b1f910cdde9c5b3e978546ea4'}
+  - {seq: 15, filename: KR6x0034_015-N.yaml, hash: 'sha256:34671f9f13ec150f1a3a4272679dbf2a4ab34cdbf2d56082956b05943fa7b821'}
+  - {seq: 16, filename: KR6x0034_016-N.yaml, hash: 'sha256:04578b6fd2d5db1578aaa7bdd9061bc614ba18bb1451c206ec4bd19183e45aa1'}
+  - {seq: 17, filename: KR6x0034_017-N.yaml, hash: 'sha256:1ad88047236c042317d6710060acfabad20370e9b6f570a4472d2e6c061173a7'}
+  - {seq: 18, filename: KR6x0034_018-N.yaml, hash: 'sha256:fc060648a290406177cfc636caad65c4c0dde65af0d5ba47010b123ac023db9d'}
+  - {seq: 19, filename: KR6x0034_019-N.yaml, hash: 'sha256:51f1651b70f25c3fd0393736182c66da55a50ab713fd04427e5bfbb21c08b9b3'}
+  - {seq: 20, filename: KR6x0034_020-N.yaml, hash: 'sha256:92a577c12d28bda92bb92c4eec26daef839e411bf1bb5a97bdde55f0cd6fdd78'}
+  - {seq: 21, filename: KR6x0034_021-N.yaml, hash: 'sha256:f6ecf51a053b159c3429f06b408ff354279ebcfc1b5d5d12aa0419647da9cbcd'}
+  - {seq: 22, filename: KR6x0034_022-N.yaml, hash: 'sha256:2addb50a0bd15ea6383b11edbf409c1ae2947e8ce78f2621ab13cc49111f6fcd'}
+  - {seq: 23, filename: KR6x0034_023-N.yaml, hash: 'sha256:0a5b0fe2e8c4e26482d9f2027b2ae9a992c8eae34c6d22949f24b31c6db29f2c'}
+  - {seq: 24, filename: KR6x0034_024-N.yaml, hash: 'sha256:73ea11a8bbb89a8d1a7a74ddbe20aa23fe7d86804c32d41e57e6e92e589a22b7'}
+  - {seq: 25, filename: KR6x0034_025-N.yaml, hash: 'sha256:6d08b0c19157f57f2555913e710c5dd8a4a7d550b1e50b6daef674358ef1d3bd'}
+  - {seq: 26, filename: KR6x0034_026-N.yaml, hash: 'sha256:0944abf97bbfa08249eb8487bfdb00f4137acb461199956558594a581a904745'}
+  - {seq: 27, filename: KR6x0034_027-N.yaml, hash: 'sha256:258f0f9e10fcf22c0b3e2ce8a0956b1e5c7709192e27862b7600d03ec4ac6f5c'}
+  - {seq: 28, filename: KR6x0034_028-N.yaml, hash: 'sha256:340dc957cf17964e28f5e8da6b8bac60d5226d9fd7910b3ad45d76b61e7ce7f6'}
+  - {seq: 29, filename: KR6x0034_029-N.yaml, hash: 'sha256:d77d21cfe7fb4873c0e4a38a5d1204638ad8e8cf9522be5e8a661420065903b9'}
+  - {seq: 30, filename: KR6x0034_030-N.yaml, hash: 'sha256:c5273d9a2532f5c58fc6d12e9a230fef4948ccbbfc4cbe20ac78995b1b4e79a1'}
+  - {seq: 31, filename: KR6x0034_031-N.yaml, hash: 'sha256:e9f4187b90f2df59350117f4518681040c7ef925dd5a1379c4ba15f7a36bf988'}
+  - {seq: 32, filename: KR6x0034_032-N.yaml, hash: 'sha256:5ef896fbab20115b8ae60a1764f7b17bb467db27c8117899a9f6e7fa3470cf6f'}
+  - {seq: 33, filename: KR6x0034_033-N.yaml, hash: 'sha256:ab251ac064e657d0acf1732f8475cbfaee1c36c38bc6b994cfaf4a1f877081a5'}
+  - {seq: 34, filename: KR6x0034_034-N.yaml, hash: 'sha256:abcdba3054f6472a1f9111373472902b369fbb1ca5b69361540b071dda94e2e6'}
+  - {seq: 35, filename: KR6x0034_035-N.yaml, hash: 'sha256:a2ab18a87ed20399eca2ef822173319d3fe0f8cfe80c5483d3de2ae2936e7417'}
+  - {seq: 36, filename: KR6x0034_036-N.yaml, hash: 'sha256:29092226bbf250639d03a5813a983f67bbe80e79384192293458c43d2a7b61f2'}
+  - {seq: 37, filename: KR6x0034_037-N.yaml, hash: 'sha256:bd6dadff3773b134a32503362f2ee5e9375afa0bd3d825e294710d858ac5dd8b'}
+  - {seq: 38, filename: KR6x0034_038-N.yaml, hash: 'sha256:9fcd9732cd875433e573ca4be84f2a02fa9a7121fc7af77f73bf702da46605cd'}
+  - {seq: 39, filename: KR6x0034_039-N.yaml, hash: 'sha256:8681806fcbfabd885a78106bdfd3147bf45f2145c29a947ebcad722c62c9138b'}
+  - {seq: 40, filename: KR6x0034_040-N.yaml, hash: 'sha256:57973e3d0f64e78bb4cabefb10833296e7234bb35276a1ce4fb5991bf7f6107c'}
+  - {seq: 41, filename: KR6x0034_041-N.yaml, hash: 'sha256:c9b7ba50f43fe10741d86eea82777b68c8ad29c5d0ab67a5b5d5507291214b9f'}
+  - {seq: 42, filename: KR6x0034_042-N.yaml, hash: 'sha256:73f9aa9e603c99899d851118743021611e6a63a423df7abb41ac2bdbde4d8bcd'}
+  - {seq: 43, filename: KR6x0034_043-N.yaml, hash: 'sha256:a5ec7d3bc96826a5c4ca6cfc72a4dd6e6396eb7f9f05c0aa412ca12cec061aac'}
+  - {seq: 44, filename: KR6x0034_044-N.yaml, hash: 'sha256:1cd99067a0d6350a45cce9b2dc62ffab2126afc41e8ca689257ed3871d838801'}
+  - {seq: 45, filename: KR6x0034_045-N.yaml, hash: 'sha256:64df3fbdc8769fd14b235bfe8458d13ee4ff39ed00cff97d187be23fb195c6e0'}
+  - {seq: 46, filename: KR6x0034_046-N.yaml, hash: 'sha256:10effdba77f625a2bcc40acb9870dc3ca2e86ffb0d5478caad830c6445bec6d0'}
+  - {seq: 47, filename: KR6x0034_047-N.yaml, hash: 'sha256:705200b2256cfd956004316f0c0f0c08f1a34ff50ec7b4b78ea8a16a85376683'}
+  - {seq: 48, filename: KR6x0034_048-N.yaml, hash: 'sha256:019cf780e1f80c2eff55dab5486c692cc0251e453ee62ff8008406061ff25b76'}
+  - {seq: 49, filename: KR6x0034_049-N.yaml, hash: 'sha256:82ec8ca3da6233b5bf38037af62efeba4f38c9368dcfeb086e036d754b119418'}
+  - {seq: 50, filename: KR6x0034_050-N.yaml, hash: 'sha256:168741bde028c017ec75cc81c937864210810c9e2a248c5be0ecc5980a47f374'}
+  - {seq: 51, filename: KR6x0034_051-N.yaml, hash: 'sha256:4a4172abc971f1b989f505c1e7047f9b16797fb85b640f2acf8bafebb77dd472'}
+  - {seq: 52, filename: KR6x0034_052-N.yaml, hash: 'sha256:e55db5ac0824587616a59b7a66756acb3f17ca5162ff4523dad6e2f2582168e0'}
+  - {seq: 53, filename: KR6x0034_053-N.yaml, hash: 'sha256:75d5f3df27af99f97a5757fab9a2aae6cf8515cd6c02eb90c74eca89646b20c7'}
+  - {seq: 54, filename: KR6x0034_054-N.yaml, hash: 'sha256:ae60028d07964eed731bd59abe76a6e45e7b43acb8bc70650e0acf351deec309'}
+  - {seq: 55, filename: KR6x0034_055-N.yaml, hash: 'sha256:13a1240727496ad5c93f6af8c799181a2b4bd0cd6572d92263cf98a755eb7f0f'}
+  - {seq: 56, filename: KR6x0034_056-N.yaml, hash: 'sha256:d8c143a24df4b8ff662d3c9a9839681a3281378a3acb8d623e999df730f7bd13'}
+  - {seq: 57, filename: KR6x0034_057-N.yaml, hash: 'sha256:c0f84f5490709ea48aa127b3f97a62eafae62b87076affcf8198ff9675c04db2'}
+  - {seq: 58, filename: KR6x0034_058-N.yaml, hash: 'sha256:3470e43710240dfcd5fbf78b10bc2f3200b95ef2e46b2c5ca6d33b81809e0a12'}
+  - {seq: 59, filename: KR6x0034_059-N.yaml, hash: 'sha256:a7f9b23d86645ef78bfcea2ae4f9dd0202b7eee7e0414ac3f23a8e2f9110e5b3'}
+  - {seq: 60, filename: KR6x0034_060-N.yaml, hash: 'sha256:d788a8ba37fce199a864a8d981b0f717b3717602a475293159c65d3b57c29b97'}
+  - {seq: 61, filename: KR6x0034_061-N.yaml, hash: 'sha256:39731159e06a461692ce09bb615078fa9d3ec3c99b6e0c9337334445b83aea71'}
+  - {seq: 62, filename: KR6x0034_062-N.yaml, hash: 'sha256:b2f309319e6f8573049ef84911e4b99bb2f745a2d9680e58268fb8043c162f09'}
+  - {seq: 63, filename: KR6x0034_063-N.yaml, hash: 'sha256:d36e1f930e04619968b13a1ec44b065218aba82ffc5607371ca7f3f402df7fe8'}
+  - {seq: 64, filename: KR6x0034_064-N.yaml, hash: 'sha256:db240a80cc04b607a590fdbda5e4b106af98f4430f2d5dc441c3be1e3de76eba'}
+  - {seq: 65, filename: KR6x0034_065-N.yaml, hash: 'sha256:0cb6d3a27705f5b533b90ca095981ccbe9a015ae307f923511569c1a255ec0e4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6x0034_001-N.markers.yaml, hash: 'sha256:5541e2e3eb1b9fb047205c7b282c17e46715e01a307eeb1f317bb26a5c745d43'}
+  - {seq: 2, role: markers, filename: assets/KR6x0034_002-N.markers.yaml, hash: 'sha256:7618d9e71121387d624fc0f6bc7e2b3e38852cd26a0ec23181403b353c2af54c'}
+  - {seq: 3, role: markers, filename: assets/KR6x0034_003-N.markers.yaml, hash: 'sha256:3dcfab1e8e23b8e21e647261e74b1bc74e846a30c1cb4c4d753abefffc41d240'}
+  - {seq: 4, role: markers, filename: assets/KR6x0034_004-N.markers.yaml, hash: 'sha256:a34f5c8f9a18ffa56aeb5dd97003e45c75517b1286059b89a68d99cd6313ceda'}
+  - {seq: 5, role: markers, filename: assets/KR6x0034_005-N.markers.yaml, hash: 'sha256:792cd01640afb6b2e1ed7f38240a4cceb7396bdfb7772123eb5fdb353e6a3284'}
+  - {seq: 6, role: markers, filename: assets/KR6x0034_006-N.markers.yaml, hash: 'sha256:392b8a0ec0827e61947aac5643b9fc762639f7cd66d73b3e123642ef3c211645'}
+  - {seq: 7, role: markers, filename: assets/KR6x0034_007-N.markers.yaml, hash: 'sha256:5da2654cb6f2516c707315fa93d58ee024c499420db8e5da01962dae32d405de'}
+  - {seq: 8, role: markers, filename: assets/KR6x0034_008-N.markers.yaml, hash: 'sha256:ddd6679931cc42db10f54e2754ac8d31df8adba182126406700d1d8235f883b5'}
+  - {seq: 9, role: markers, filename: assets/KR6x0034_009-N.markers.yaml, hash: 'sha256:ea0b87a4d7d5071757c417101efe93ede005dbc57b8d97488cc7138fc5e2073d'}
+  - {seq: 10, role: markers, filename: assets/KR6x0034_010-N.markers.yaml, hash: 'sha256:7fe5b2f66fa67e5a8e01e3dbbf643738466efb4dfe7e56dc7a4ea8d21546caf2'}
+  - {seq: 11, role: markers, filename: assets/KR6x0034_011-N.markers.yaml, hash: 'sha256:5904361e105dd6404e0cc306bca799396f26576ce8d6b2a6f9293de1d9f5bec9'}
+  - {seq: 12, role: markers, filename: assets/KR6x0034_012-N.markers.yaml, hash: 'sha256:85d3515a971087122c62d36dba2f80e9491b87fff28dd478046aab5a65228379'}
+  - {seq: 13, role: markers, filename: assets/KR6x0034_013-N.markers.yaml, hash: 'sha256:fa03dac04abef1504c4be9a441e7c50e2422d46b6c2e8ff2a08372dee0f0538a'}
+  - {seq: 14, role: markers, filename: assets/KR6x0034_014-N.markers.yaml, hash: 'sha256:884e06eeed514e5d764b41d75301ddc1b6cd588152f6457364c5c89ea1dd6a28'}
+  - {seq: 15, role: markers, filename: assets/KR6x0034_015-N.markers.yaml, hash: 'sha256:185d25d1bf84d0a9c5bb4424247219ed15eeb253199b7d0a7fb50760ea429ff4'}
+  - {seq: 16, role: markers, filename: assets/KR6x0034_016-N.markers.yaml, hash: 'sha256:547f2c83970dc7fd604a84fd39d210ad39fb93cd36a046cf7886837bc28ef94e'}
+  - {seq: 17, role: markers, filename: assets/KR6x0034_017-N.markers.yaml, hash: 'sha256:2f83aa55a924205fde04d86daeb5396fd9811506530f2c080b79f1c1002a1224'}
+  - {seq: 18, role: markers, filename: assets/KR6x0034_018-N.markers.yaml, hash: 'sha256:8e76deeae44f700e306ce806bd82f1feaceae4561373b7d6ca63f4c8ed65d2c1'}
+  - {seq: 19, role: markers, filename: assets/KR6x0034_019-N.markers.yaml, hash: 'sha256:1ae854d5992e2fe1ebf46973d596f93ba13f82d4e2f9bd8ed0684e9129fe54a9'}
+  - {seq: 20, role: markers, filename: assets/KR6x0034_020-N.markers.yaml, hash: 'sha256:15dc1b3c35cdc6a9e19b68aa36c9cb4674849cf52fcfe2e704cd6b37d6c4ddf3'}
+  - {seq: 21, role: markers, filename: assets/KR6x0034_021-N.markers.yaml, hash: 'sha256:21857d833a9c4ab24eafdb6951ebc583c13c09cfd01dad134f5c18bf995e09cf'}
+  - {seq: 22, role: markers, filename: assets/KR6x0034_022-N.markers.yaml, hash: 'sha256:5488ffe6db4394f18e9e87e1a284c305b85ef79f732ab5bb8832e264a4674774'}
+  - {seq: 23, role: markers, filename: assets/KR6x0034_023-N.markers.yaml, hash: 'sha256:77a7e7ec2a050d4155533fd929ecb0d57eb5dbac43e95a0e7310111261ca5bbd'}
+  - {seq: 24, role: markers, filename: assets/KR6x0034_024-N.markers.yaml, hash: 'sha256:dc5f0609c897096cd7ecc54643e7d1cbcbb152dc4896928aae058cb660e1d3fb'}
+  - {seq: 25, role: markers, filename: assets/KR6x0034_025-N.markers.yaml, hash: 'sha256:ea04fcc9e1bc24158d571c950daed3566ab706649b6bb381f59d0e4eae2779a3'}
+  - {seq: 26, role: markers, filename: assets/KR6x0034_026-N.markers.yaml, hash: 'sha256:72c2db31b7a1f4cde38212581bc7c22126deb4160793634df57bc4593a941cb6'}
+  - {seq: 27, role: markers, filename: assets/KR6x0034_027-N.markers.yaml, hash: 'sha256:11f73da8d412390590825feefa00d6bfa189f4ec9c8c4467e13c0f12a6c6d5ce'}
+  - {seq: 28, role: markers, filename: assets/KR6x0034_028-N.markers.yaml, hash: 'sha256:e803643c0e059b584f5a03a2e52c5900290b621af4ed9307f7c4b2451b2a899f'}
+  - {seq: 29, role: markers, filename: assets/KR6x0034_029-N.markers.yaml, hash: 'sha256:aefe5f301acf9274208201b9dd5a72076302629442e72e4528ba7f1c8342664b'}
+  - {seq: 30, role: markers, filename: assets/KR6x0034_030-N.markers.yaml, hash: 'sha256:e2118de122e036cac504a7cfea605fec70794e6219cec069a246f49ce8992c00'}
+  - {seq: 31, role: markers, filename: assets/KR6x0034_031-N.markers.yaml, hash: 'sha256:86423634982d6bdfbe2d69e9c94898857aa17c764bc0653197c23cbfd89e87d4'}
+  - {seq: 32, role: markers, filename: assets/KR6x0034_032-N.markers.yaml, hash: 'sha256:b65088fafa5f645fa34bffaceb5a7cacf259774672e4e9f00982b310ee6c745f'}
+  - {seq: 33, role: markers, filename: assets/KR6x0034_033-N.markers.yaml, hash: 'sha256:6d11fafe1fbe0edd14ea48afea4bf4208da1f4cc738a5e71f3d9888c1e800405'}
+  - {seq: 34, role: markers, filename: assets/KR6x0034_034-N.markers.yaml, hash: 'sha256:eb383f7c9b631edeba3cbe5a70b86adad04bfaeba40c4b57e9c746dd9d6b1fd5'}
+  - {seq: 35, role: markers, filename: assets/KR6x0034_035-N.markers.yaml, hash: 'sha256:100fe0c5a594538e7f677580861c0036057e7f06269a786826dde0e275ec3ce8'}
+  - {seq: 36, role: markers, filename: assets/KR6x0034_036-N.markers.yaml, hash: 'sha256:2f47e7afbb3a3aa86fe99e4950006aee7b6a09fa00d06744de9f6e28c2ed1e05'}
+  - {seq: 37, role: markers, filename: assets/KR6x0034_037-N.markers.yaml, hash: 'sha256:c5cbf5e5ea25fd3057b8fd24a7dff9d57a70bf24f4d8f78b7b9ad5c8e698f82a'}
+  - {seq: 38, role: markers, filename: assets/KR6x0034_038-N.markers.yaml, hash: 'sha256:dc0c95a8c5d9a997d9ba9cb448cd8c0073c4c8d5f5d8917952843678f4fe62aa'}
+  - {seq: 39, role: markers, filename: assets/KR6x0034_039-N.markers.yaml, hash: 'sha256:d9ad19aafa1bbda83c3ca4a686455776043f596cb817769933a58312d4c08efc'}
+  - {seq: 40, role: markers, filename: assets/KR6x0034_040-N.markers.yaml, hash: 'sha256:e6da573e837b5f504c3a58c4cd258816cd95084d306e751a08b57de1e4fbfc86'}
+  - {seq: 41, role: markers, filename: assets/KR6x0034_041-N.markers.yaml, hash: 'sha256:6b1e14de2614f2d7f2595828c8f110b35d0ba71a8855b1a4eb896d37e3fe2cd6'}
+  - {seq: 42, role: markers, filename: assets/KR6x0034_042-N.markers.yaml, hash: 'sha256:6e0020cd6154d9fcb322767a925f535636a4f1b786d2b1a0fd40539bf7b88bf9'}
+  - {seq: 43, role: markers, filename: assets/KR6x0034_043-N.markers.yaml, hash: 'sha256:b5c689a3d52a5e7f75260d277a4889d558b0b15b3de6fe33bd72da35ad7fb6cd'}
+  - {seq: 44, role: markers, filename: assets/KR6x0034_044-N.markers.yaml, hash: 'sha256:8a888f94fe8d226ed50a183ff72948cd2e01e7423e7106e5eb9dcdb8408aa0a6'}
+  - {seq: 45, role: markers, filename: assets/KR6x0034_045-N.markers.yaml, hash: 'sha256:1831db4b95015574b8ee417c5dd3281f7cbbcbd9d0705fa10ede427078150dd0'}
+  - {seq: 46, role: markers, filename: assets/KR6x0034_046-N.markers.yaml, hash: 'sha256:bc14ce559062a3cdca3ae1e8b010258af41dd77c36254eb68b5743f8607e2755'}
+  - {seq: 47, role: markers, filename: assets/KR6x0034_047-N.markers.yaml, hash: 'sha256:aa2c8ff4f0a2a86893a0235cf0af716b0e459df7274e572d83e5d7420a5bca9b'}
+  - {seq: 48, role: markers, filename: assets/KR6x0034_048-N.markers.yaml, hash: 'sha256:8cf8a65ce955cd93144be105bcc0235ec1afc911ef0042c818550942a85ff51c'}
+  - {seq: 49, role: markers, filename: assets/KR6x0034_049-N.markers.yaml, hash: 'sha256:4c861d980d90622fdab5af5a0b52fb75e8b7c1ff3876f77669be3b64c327cd1d'}
+  - {seq: 50, role: markers, filename: assets/KR6x0034_050-N.markers.yaml, hash: 'sha256:3f6cd20d2be7aa4a18ce1e9a97229bbed1c40e19802595b15621591bf81f6062'}
+  - {seq: 51, role: markers, filename: assets/KR6x0034_051-N.markers.yaml, hash: 'sha256:6f96743ade932f162b10ab6d2a6693746db185ee97a98c78fc22a799c9f3332e'}
+  - {seq: 52, role: markers, filename: assets/KR6x0034_052-N.markers.yaml, hash: 'sha256:cbb596fbab4b07a14b62a2d2154ca51d619024cebcd3b528b6ff9e492546559e'}
+  - {seq: 53, role: markers, filename: assets/KR6x0034_053-N.markers.yaml, hash: 'sha256:64f2c5776dcc3450a9171b12816993c871b7f38a8d3ce4641b1d9371e1ff223d'}
+  - {seq: 54, role: markers, filename: assets/KR6x0034_054-N.markers.yaml, hash: 'sha256:4a300d3a29adcbdc7a46621def99d811dbc5a9e6f354ab3439bf7392e187cb34'}
+  - {seq: 55, role: markers, filename: assets/KR6x0034_055-N.markers.yaml, hash: 'sha256:48cbbb98598b3166b6d6ab2db15362a0cc74100b965da6a8dec4b307f796bf81'}
+  - {seq: 56, role: markers, filename: assets/KR6x0034_056-N.markers.yaml, hash: 'sha256:b3c5488313a9acae1b9b09a9238db6d89322f2240c5350fd7776d71ce86ed6ae'}
+  - {seq: 57, role: markers, filename: assets/KR6x0034_057-N.markers.yaml, hash: 'sha256:c2875d539111c3caff676ac9fc7ff00f1c7bdc34a6496b725aae4822963b92d3'}
+  - {seq: 58, role: markers, filename: assets/KR6x0034_058-N.markers.yaml, hash: 'sha256:39c96237a179a5d0539dac46383896205d055c1f3e720b47f2ed574b445f5320'}
+  - {seq: 59, role: markers, filename: assets/KR6x0034_059-N.markers.yaml, hash: 'sha256:77a8bf1e11d63992ab91e737b3fb6872fd5d7a1a4153bff77fa6a14d9ccd7f13'}
+  - {seq: 60, role: markers, filename: assets/KR6x0034_060-N.markers.yaml, hash: 'sha256:9bf4f594c011fea770b8787ff67c03bd1ef65df6bec4be3a2f224f3864e602dc'}
+  - {seq: 61, role: markers, filename: assets/KR6x0034_061-N.markers.yaml, hash: 'sha256:cf51361930c3acf42718d107a22b420849fbbac9aaca1ab040dcfa3d046761eb'}
+  - {seq: 62, role: markers, filename: assets/KR6x0034_062-N.markers.yaml, hash: 'sha256:4d8154fab63d0afc86797da297fd51427cc44ab7e89d96b734470db35796aef6'}
+  - {seq: 63, role: markers, filename: assets/KR6x0034_063-N.markers.yaml, hash: 'sha256:248a94e9d8b236c69d88a81fb5342f0a666b2e72441c174effbcf72fba997394'}
+  - {seq: 64, role: markers, filename: assets/KR6x0034_064-N.markers.yaml, hash: 'sha256:08eb9e8e56afa7611c1ce121d6d1598153342ef5603b38e9c18595a8ff87be9e'}
+  - {seq: 65, role: markers, filename: assets/KR6x0034_065-N.markers.yaml, hash: 'sha256:b3afaec2b61b4960bfdd86492c8126d4aa506d793def0e30d3e210a25c848219'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6x0034_N_001-juan-start
+    span:
+    - body
+    - 0
+    - 5161
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6x0034_N_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三十七章　六王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6x0034_N_002-juan-start
+    span:
+    - body
+    - 0
+    - 3106
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6x0034_N_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三十八章　十王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6x0034_N_003-juan-start
+    span:
+    - body
+    - 0
+    - 1592
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6x0034_N_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第三十九章　二王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6x0034_N_004-juan-start
+    span:
+    - body
+    - 0
+    - 5
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6x0034_N_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十章　〔缺〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6x0034_N_005-juan-start
+    span:
+    - body
+    - 0
+    - 2657
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6x0034_N_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十一章　八王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6x0034_N_006-juan-start
+    span:
+    - body
+    - 0
+    - 1922
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6x0034_N_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十二章　二王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6x0034_N_007-juan-start
+    span:
+    - body
+    - 0
+    - 6
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6x0034_N_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十三章　〔缺〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6x0034_N_008-juan-start
+    span:
+    - body
+    - 0
+    - 3913
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6x0034_N_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十四章　六王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6x0034_N_009-juan-start
+    span:
+    - body
+    - 0
+    - 2207
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6x0034_N_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十五章　四王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6x0034_N_010-juan-start
+    span:
+    - body
+    - 0
+    - 1220
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6x0034_N_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十六章　三王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6x0034_N_011-juan-start
+    span:
+    - body
+    - 0
+    - 1661
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6x0034_N_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十七章　〔失題〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6x0034_N_012-juan-start
+    span:
+    - body
+    - 0
+    - 4101
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6x0034_N_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十八章　六王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6x0034_N_013-juan-start
+    span:
+    - body
+    - 0
+    - 2379
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6x0034_N_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第四十九章　五王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6x0034_N_014-juan-start
+    span:
+    - body
+    - 0
+    - 2221
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6x0034_N_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十章　一王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6x0034_N_015-juan-start
+    span:
+    - body
+    - 0
+    - 3493
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6x0034_N_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十一章　二王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6x0034_N_016-juan-start
+    span:
+    - body
+    - 0
+    - 2259
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6x0034_N_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十二章　二王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6x0034_N_017-juan-start
+    span:
+    - body
+    - 0
+    - 1396
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6x0034_N_017-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十三章　五王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6x0034_N_018-juan-start
+    span:
+    - body
+    - 0
+    - 1837
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6x0034_N_018-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十四章　三王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6x0034_N_019-juan-start
+    span:
+    - body
+    - 0
+    - 949
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6x0034_N_019-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十五章　劫掠楞伽島
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6x0034_N_020-juan-start
+    span:
+    - body
+    - 0
+    - 498
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6x0034_N_020-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十六章　六王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6x0034_N_021-juan-start
+    span:
+    - body
+    - 0
+    - 2021
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6x0034_N_021-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十七章　征服魯哈那之敵
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6x0034_N_022-juan-start
+    span:
+    - body
+    - 0
+    - 1576
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6x0034_N_022-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十八章　向阿努羅達普羅進軍
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6x0034_N_023-juan-start
+    span:
+    - body
+    - 0
+    - 1384
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6x0034_N_023-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第五十九章　愛護之行政
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6x0034_N_024-juan-start
+    span:
+    - body
+    - 0
+    - 2431
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6x0034_N_024-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十章　世間與教之愛護行政
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6x0034_N_025-juan-start
+    span:
+    - body
+    - 0
+    - 1943
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6x0034_N_025-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十一章　四王行狀次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6x0034_N_026-juan-start
+    span:
+    - body
+    - 0
+    - 1710
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6x0034_N_026-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十二章　王子誕生
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6x0034_N_027-juan-start
+    span:
+    - body
+    - 0
+    - 1394
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6x0034_N_027-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十三章　桑伽多利上京
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6x0034_N_028-juan-start
+    span:
+    - body
+    - 0
+    - 1732
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6x0034_N_028-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十四章　向他州出遊
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6x0034_N_029-juan-start
+    span:
+    - body
+    - 0
+    - 1156
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6x0034_N_029-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十五章　將軍殺戮
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6x0034_N_030-juan-start
+    span:
+    - body
+    - 0
+    - 4197
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6x0034_N_030-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十六章　他州事情觀察
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6x0034_N_031-juan-start
+    span:
+    - body
+    - 0
+    - 2568
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6x0034_N_031-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十七章　大阿提普達〔官〕之祝祭
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6x0034_N_032-juan-start
+    span:
+    - body
+    - 0
+    - 1622
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6x0034_N_032-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十八章　自國繁榮之行政
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6x0034_N_033-juan-start
+    span:
+    - body
+    - 0
+    - 973
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6x0034_N_033-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第六十九章　軍備資財之蓄積
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6x0034_N_034-juan-start
+    span:
+    - body
+    - 0
+    - 9054
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6x0034_N_034-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十章　王權附還
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6x0034_N_035-juan-start
+    span:
+    - body
+    - 0
+    - 794
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6x0034_N_035-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十一章　〔失題〕
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6x0034_N_036-juan-start
+    span:
+    - body
+    - 0
+    - 8814
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6x0034_N_036-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十二章　灌頂祭次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6x0034_N_037-juan-start
+    span:
+    - body
+    - 0
+    - 4398
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6x0034_N_037-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十三章　普羅提普羅修理之次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6x0034_N_038-juan-start
+    span:
+    - body
+    - 0
+    - 6660
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6x0034_N_038-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十四章　齒舍利祭次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6x0034_N_039-juan-start
+    span:
+    - body
+    - 0
+    - 5467
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6x0034_N_039-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七五章　魯哈那州之征服
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6x0034_N_040-juan-start
+    span:
+    - body
+    - 0
+    - 9602
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6x0034_N_040-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十六章　羅至那普羅之攻略次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6x0034_N_041-juan-start
+    span:
+    - body
+    - 0
+    - 3126
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6x0034_N_041-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十七章　於般睹國之勝利
+  type: mulu
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6x0034_N_042-juan-start
+    span:
+    - body
+    - 0
+    - 3061
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR6x0034_N_042-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十八章　令建立精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6x0034_N_043-juan-start
+    span:
+    - body
+    - 0
+    - 2456
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6x0034_N_043-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第七十九章　築造其他之林園
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6x0034_N_044-juan-start
+    span:
+    - body
+    - 0
+    - 2299
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6x0034_N_044-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十章　十六王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6x0034_N_045-juan-start
+    span:
+    - body
+    - 0
+    - 2075
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6x0034_N_045-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十一章　一王章
+  type: mulu
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6x0034_N_046-juan-start
+    span:
+    - body
+    - 0
+    - 1432
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR6x0034_N_046-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十二章　齒舍利尊神變示現
+  type: mulu
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6x0034_N_047-juan-start
+    span:
+    - body
+    - 0
+    - 1417
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR6x0034_N_047-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十三章　敵王克服次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6x0034_N_048-juan-start
+    span:
+    - body
+    - 0
+    - 1150
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6x0034_N_048-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十四章　於教行奉事
+  type: mulu
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6x0034_N_049-juan-start
+    span:
+    - body
+    - 0
+    - 3106
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR6x0034_N_049-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十五章　行種種之善事
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6x0034_N_050-juan-start
+    span:
+    - body
+    - 0
+    - 1485
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6x0034_N_050-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十六章　行起種種之善事
+  type: mulu
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6x0034_N_051-juan-start
+    span:
+    - body
+    - 0
+    - 1873
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR6x0034_N_051-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十七章　讓王事之荷負
+  type: mulu
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR6x0034_N_052-juan-start
+    span:
+    - body
+    - 0
+    - 3015
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR6x0034_N_052-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十八章　建設普羅茲提城
+  type: mulu
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR6x0034_N_053-juan-start
+    span:
+    - body
+    - 0
+    - 1887
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR6x0034_N_053-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第八十九章　灌頂祝典說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR6x0034_N_054-juan-start
+    span:
+    - body
+    - 0
+    - 2825
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR6x0034_N_054-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十章　奇奢那耶婆夫人以下八王
+  type: mulu
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR6x0034_N_055-juan-start
+    span:
+    - body
+    - 0
+    - 1183
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR6x0034_N_055-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十一章　婆羅茲加瑪普奢等四王
+  type: mulu
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6x0034_N_056-juan-start
+    span:
+    - body
+    - 0
+    - 953
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR6x0034_N_056-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十二章　奢耶婆夫等七王
+  type: mulu
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR6x0034_N_057-juan-start
+    span:
+    - body
+    - 0
+    - 507
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR6x0034_N_057-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十三章　瑪耶達奴等二王
+  type: mulu
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR6x0034_N_058-juan-start
+    span:
+    - body
+    - 0
+    - 683
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR6x0034_N_058-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十四章　單瑪羅奢王
+  type: mulu
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR6x0034_N_059-juan-start
+    span:
+    - body
+    - 0
+    - 666
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR6x0034_N_059-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十五章　勢那羅達那王
+  type: mulu
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR6x0034_N_060-juan-start
+    span:
+    - body
+    - 0
+    - 1110
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR6x0034_N_060-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十六章　羅普奢西哈王
+  type: mulu
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR6x0034_N_061-juan-start
+    span:
+    - body
+    - 0
+    - 1677
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR6x0034_N_061-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十七章　奇瑪羅單瑪等二王
+  type: mulu
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR6x0034_N_062-juan-start
+    span:
+    - body
+    - 0
+    - 2316
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR6x0034_N_062-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十八章　西利奇奢耶羅奢西哈王
+  type: mulu
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6x0034_N_063-juan-start
+    span:
+    - body
+    - 0
+    - 4988
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR6x0034_N_063-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第九十九章　即位祝事等
+  type: mulu
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR6x0034_N_064-juan-start
+    span:
+    - body
+    - 0
+    - 7195
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR6x0034_N_064-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第一百章　奇提西利羅奢西哈王
+  type: mulu
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR6x0034_N_065-juan-start
+    span:
+    - body
+    - 0
+    - 729
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR6x0034_N_065-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第一百零一章　未完
+  type: mulu
+  level: 1
+hash: sha256:4db873117702534c7bdbd564d6a48e4e4ea0cffbae4478d110f5a898e6a7b9ca

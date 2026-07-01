@@ -1,0 +1,12 @@
+canonical_identifier: bkk:krp/KR6x0034/N/v1/markers/4
+seq: 4
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR6x0034_N_004-0028a09, ed: 'N', 'n': 0028a09}
+  - {type: line-break, offset: 0, content: '', id: KR6x0034_N_004-0028a10, ed: 'N', 'n': 0028a10}
+  - {type: indent, offset: 4, content: 　, id: KR6x0034_N_004-bkkind1}
+  - {type: punctuation, offset: 4, content: 〔, id: KR6x0034_N_004-bkkpn1}
+  - {type: punctuation, offset: 5, content: 〕, id: KR6x0034_N_004-bkkpn2}
+  back: []
+hash: sha256:a34f5c8f9a18ffa56aeb5dd97003e45c75517b1286059b89a68d99cd6313ceda
