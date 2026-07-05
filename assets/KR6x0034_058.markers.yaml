@@ -123,9 +123,7 @@ markers:
   - {type: punctuation, offset: 470, content: ，, id: KR6x0034_N_058-bkkpn92}
   - {type: line-break, offset: 472, content: '', id: KR6x0034_N_058-0408a05, ed: 'N', 'n': 0408a05}
   - {type: punctuation, offset: 475, content: ，, id: KR6x0034_N_058-bkkpn93}
-  - {type: substitution, offset: 479, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 480, content: ，, id: KR6x0034_N_058-bkkpn94}
-  - {type: substitution, offset: 482, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 491, content: ，, id: KR6x0034_N_058-bkkpn95}
   - {type: punctuation, offset: 491, content: 〔, id: KR6x0034_N_058-bkkpn96}
   - {type: punctuation, offset: 493, content: 〕, id: KR6x0034_N_058-bkkpn97}
@@ -167,7 +165,6 @@ markers:
   - {type: punctuation, offset: 595, content: 〔, id: KR6x0034_N_058-bkkpn127}
   - {type: punctuation, offset: 596, content: 〕, id: KR6x0034_N_058-bkkpn128}
   - {type: punctuation, offset: 599, content: ，, id: KR6x0034_N_058-bkkpn129}
-  - {type: substitution, offset: 600, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 604, content: ，, id: KR6x0034_N_058-bkkpn130}
   - {type: punctuation, offset: 613, content: ，, id: KR6x0034_N_058-bkkpn131}
   - {type: line-break, offset: 617, content: '', id: KR6x0034_N_058-0408a10, ed: 'N', 'n': 0408a10}
@@ -202,4 +199,4 @@ markers:
   - {type: line-break, offset: 683, content: '', id: KR6x0034_N_058-0409a01, ed: 'N', 'n': 0409a01}
   - {type: line-break, offset: 683, content: '', id: KR6x0034_N_058-0409a02, ed: 'N', 'n': 0409a02}
   back: []
-hash: sha256:72956e81557949adb0d6c98fb754467f7c59640a3bf4a3de2fe031de2baae01c
+hash: sha256:4cc7a5d67424fe6bfd243fae3a7c36e44f9c34a1565d80a5ffe2f0f6782e37f5
