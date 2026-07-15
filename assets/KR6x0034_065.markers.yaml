@@ -139,6 +139,7 @@ markers:
   - {type: xml-element, offset: 457, content: '', id: pN66p0461a1101_end, name: p, role: close, attrs: {'xml:id': pN66p0461a1101, style: 'margin-left:0em;text-indent:2em'}}
   - {type: line-break, offset: 457, content: '', id: KR6x0034_N_065-0462a06, ed: 'N', 'n': 0462a06}
   - {type: xml-element, offset: 457, content: '', id: pN66p0462a0601, name: p, role: open, attrs: {'xml:id': pN66p0462a0601, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: substitution, offset: 461, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 471, content: ，, id: KR6x0034_N_065-bkkpn108}
   - {type: punctuation, offset: 477, content: ，, id: KR6x0034_N_065-bkkpn109}
   - {type: punctuation, offset: 486, content: ，, id: KR6x0034_N_065-bkkpn110}
@@ -182,6 +183,7 @@ markers:
   - {type: punctuation, offset: 610, content: 〔, id: KR6x0034_N_065-bkkpn141}
   - {type: punctuation, offset: 612, content: 〕, id: KR6x0034_N_065-bkkpn142}
   - {type: punctuation, offset: 612, content: ，, id: KR6x0034_N_065-bkkpn143}
+  - {type: substitution, offset: 622, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20835}}
   - {type: punctuation, offset: 623, content: ，, id: KR6x0034_N_065-bkkpn144}
   - {type: punctuation, offset: 635, content: 。, id: KR6x0034_N_065-bkkpn145}
   - {type: punctuation, offset: 635, content: （, id: KR6x0034_N_065-bkkpn146}
@@ -218,4 +220,4 @@ markers:
   - {type: line-break, offset: 729, content: '', id: KR6x0034_N_065-0463a04, ed: 'N', 'n': 0463a04}
   - {type: line-break, offset: 729, content: '', id: KR6x0034_N_065-0463a05, ed: 'N', 'n': 0463a05}
   back: []
-hash: sha256:eb5a48b3fe9d27317d69ba93a7fa476a717569312730be87332b9792de3119d2
+hash: sha256:096bd52575680567fc59bce7777e89f9ace00e9a1b8f83c90983de6a24c3932e
